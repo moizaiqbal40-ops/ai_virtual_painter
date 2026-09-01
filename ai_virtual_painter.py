@@ -5,7 +5,7 @@
 
 KEYBOARD:
   c        -> clear canvas
-  g        -> toggle glow/particle effects (turn off if FPS feels low)
+  g        -> toggle glow/particle effects
   h        -> toggle hand-skeleton overlay
   s        -> save PNG
   q / ESC  -> quit
